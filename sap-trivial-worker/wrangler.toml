@@ -1,0 +1,8 @@
+name = "sap-trivial-ranking"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sap_trivial_db"
+database_id = "15c7665b-cd9d-47e1-80fd-677f79f9ac49"
